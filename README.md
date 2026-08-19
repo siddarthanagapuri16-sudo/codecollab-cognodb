@@ -174,16 +174,24 @@ The app is a single Node process (Express serves the API and the static frontend
 3. Set the three environment variables (`COGNODB_URI`, `COGNODB_USER`, `COGNODB_PASSWORD`) in the host's dashboard.
 4. Run `npm run seed` once (locally, pointed at the same CognoDB instance, or via the host's one-off job runner) to populate data.
 
-**Demo link:** _add your hosted URL here before submitting_
+**Demo link:** https://codecollab-cognodb.onrender.com
 **Screen recording:** _add your recording link here before submitting_
 
 ---
 
 ## 8. Screenshots
 
-_Add screenshots of the Developers list, a Developer detail page (with recommendations), a Project page (with the team builder run), and the Path Finder here before submitting._
+### Developers
 
----
+![Developers](Screenshorts/DeveloperSS.png)
+
+### Projects
+
+![Projects](Screenshorts/Projects.png)
+
+### Path Finder
+
+![Path Finder](Screenshorts/pathFinder.png)
 
 ## 9. Error handling
 
