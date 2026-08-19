@@ -175,7 +175,7 @@ The app is a single Node process (Express serves the API and the static frontend
 4. Run `npm run seed` once (locally, pointed at the same CognoDB instance, or via the host's one-off job runner) to populate data.
 
 **Demo link:** https://codecollab-cognodb.onrender.com
-**Screen recording:** _add your recording link here before submitting_
+**Screen recording:** https://drive.google.com/file/d/1FcOLVHxn83RsGPcTDxsXMvbrknhyw4Tn/view?usp=drive_link
 
 ---
 
