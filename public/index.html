@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeCollab — Developer Collaboration Network</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-mark">◆</span>
+        <span class="brand-name">CodeCollab</span>
+      </div>
+      <nav class="nav">
+        <a href="#/developers" data-nav="developers">Developers</a>
+        <a href="#/projects" data-nav="projects">Projects</a>
+        <a href="#/skills" data-nav="skills">Skill Map</a>
+        <a href="#/path" data-nav="path">Path Finder</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div id="db-status" class="db-status db-status--checking">Checking database…</div>
+      </div>
+    </aside>
+    <main class="content" id="content">
+      <!-- Views are rendered here by app.js -->
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
